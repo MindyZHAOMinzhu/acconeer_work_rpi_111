@@ -1,0 +1,2 @@
+usage: gdx_usb_0902.py [-h] [--out CSV_FILENAME]
+gdx_usb_0902.py: error: unrecognized arguments: --duration 0 --window 30 --conn usb --period-ms 1000

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/mindy/acconeer_work/a111_bpm_iq_ok.py", line 9, in <module>
+    from acconeer.exptool.a111 import Client, IQServiceConfig
+ModuleNotFoundError: No module named 'acconeer'
